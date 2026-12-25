@@ -4,6 +4,11 @@
 
 [Read the Netdata release notes](https://github.com/netdata/netdata/releases)
 
+## 2.13.1-addon.0
+
+- Leave the metrics history and caches out of Home Assistant backups, which makes them much smaller
+  - After restoring a backup, Netdata starts with an empty history
+
 ## 2.8.5-addon.2
 
 - Fix when Docker Daemon is running with the containerd-snapshotter
