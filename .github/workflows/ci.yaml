@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: frenck/action-addon-linter@v2.21
+      - uses: frenck/action-addon-linter@v3.0.0
         with:
           path: ./netdata
       - run: tests/test.sh
